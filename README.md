@@ -5,6 +5,180 @@
 We encourage everyone to freely use, verify, and improve our published research to strengthen cybersecurity, enhance defensive capabilities, and protect individuals and society from cybercrime.
 
 
+# Open Source Declaration
+
+## 24-Branch 3D Hash and Minkowski Hash Research
+
+Author: Jun Tanimoto
+Affiliation: (Private) Gravitational Spacetime Research Institute
+Date: December 10, 2026
+
+## 1. Open Source Declaration
+
+The fundamental purpose of releasing our cryptographic
+research as open source is to improve global information
+security and reduce the damage caused by unauthorized
+access, data theft, data tampering, cyberattacks, and
+other forms of cybercrime.
+
+Our objective is not to monopolize technology, but to
+share technological knowledge with the global community
+and contribute to a safer digital society.
+
+We welcome the use, verification, improvement, and
+further development of our research by individuals,
+research institutions, corporations, and open source
+communities worldwide.
+
+## 2. Research Objectives
+
+Our current research focuses on the following technologies:
+
+- 24-Branch 3D Hash
+- Minkowski Hash
+- Three-dimensional cryptographic structures
+- Multidirectional projection and internal-state analysis
+- Energy-function-based search and optimization
+- Post-quantum cryptography research
+
+The objective is to investigate new mathematical and
+computational structures that may contribute to improving
+the security and integrity of information systems.
+
+## 3. Commitment to Improving Cybersecurity
+
+We will continue to investigate potential security
+weaknesses, vulnerabilities, design flaws, and mathematical
+limitations in our proposed technologies.
+
+Our continuing research will include:
+
+- Identification of potential security vulnerabilities
+- Mathematical verification of cryptographic security
+- Evaluation of preimage resistance
+- Evaluation of second-preimage resistance
+- Evaluation of collision resistance
+- Investigation of resistance to quantum computing attacks
+- Evaluation of data integrity and tamper detection
+- Computational performance and efficiency testing
+- Continuous improvement of algorithms and implementations
+
+We will actively investigate and address identified
+weaknesses and publish our findings whenever possible.
+
+## 4. Invitation to the Global Technology Community
+
+We invite Google, Microsoft, Bitcoin developers,
+cryptographic researchers, universities, corporations,
+software engineers, and open source developers throughout
+the world to freely use, examine, test, and improve
+our published technologies under the applicable licenses.
+
+Potential areas of application include:
+
+- Internet and web service security
+- Cloud computing security
+- Operating system security
+- Data integrity verification
+- Blockchain and cryptocurrency technologies
+- Post-quantum security research
+- Protection against unauthorized data modification
+
+We welcome international cooperation and independent
+technical verification.
+
+## 5. Technical Specifications and Implementation
+
+Our research includes a three-dimensional hash structure
+based on six observation directions and four subdivisions
+for each projected plane.
+
+6 directions × 4 subdivisions = 24 branches
+
+The objective is to investigate multidirectional
+information processing and the relationship between
+internal three-dimensional states and projected data.
+
+Technical specifications, mathematical formulations,
+algorithms, and implementation code are provided in
+the relevant sections and research documents.
+
+## 6. Numerical Simulations and Experimental Research
+
+We will continue to publish reproducible numerical
+simulations and experimental results.
+
+Our research will include:
+
+- 24-branch diffusion analysis
+- Three-dimensional internal-state estimation
+- Avalanche effect evaluation
+- Data tampering detection experiments
+- Energy-function-based search optimization
+- Computational complexity analysis
+- Performance comparisons with SHA-256
+- Practical application simulations
+
+Experimental results, implementation methods, and
+identified limitations will be documented to facilitate
+independent verification and further research.
+
+## 7. Independent Verification and Security Notice
+
+The proposed technologies are currently under active
+research and development.
+
+Their cryptographic security and resistance to quantum
+computing attacks have not yet been formally established.
+
+Independent security analysis, mathematical criticism,
+reproducibility testing, and constructive feedback
+are strongly encouraged.
+
+Until sufficient security verification has been completed,
+these technologies should be regarded as experimental
+and should not replace established cryptographic standards
+in security-critical production systems.
+
+## 8. License
+
+The use, modification, redistribution, and further
+development of published software are permitted in
+accordance with the applicable open source license.
+
+For software released under the MIT License, commercial
+and non-commercial use, modification, and redistribution
+are permitted subject to the conditions of that license.
+
+Please refer to the LICENSE file for the applicable
+licensing terms.
+
+Copyright (c) 2026 Jun Tanimoto
+
+## 9. Our Fundamental Philosophy
+
+Technology should not be monopolized.
+
+By sharing knowledge, encouraging independent
+verification, and cooperating internationally, we aim
+to improve the security of information systems
+throughout the world.
+
+Our ultimate objective is to contribute to a society
+in which everyone can use information technology safely
+and securely.
+
+We welcome your participation, research, verification,
+and contributions.
+
+---
+
+Jun Tanimoto
+
+(Private) Gravitational Spacetime Research Institute
+
+December 10, 2026
+
 
 
 
