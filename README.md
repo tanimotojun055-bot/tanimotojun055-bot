@@ -1,4 +1,6 @@
 
+Independent researcher in spacetime physics and cryptography. Committed to open-source research, international collaboration, and patent-free innovation.
+
 
 
 
