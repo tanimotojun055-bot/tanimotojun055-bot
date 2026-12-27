@@ -1,338 +1,112 @@
+Withdrawal of My Previous Research Policy and an Apology to the Community
 
-Independent researcher in spacetime physics and cryptography. Committed to open-source research, international collaboration, and patent-free innovation.
+Withdrawal of My Previous Policy on Patent Applications and Copyright Retention for Cryptocurrency-Related Technologies
 
+I hereby withdraw my previously announced policy regarding patent applications and copyright retention for cryptocurrency-related technologies, and I sincerely apologize to the community.
 
+I would like to explain honestly and openly the circumstances and changes in my thinking that led me to consider and publicly announce such a policy.
 
+1. Security Issues I Have Personally Experienced
 
-We encourage everyone to freely use, verify, and improve our published research to strengthen cybersecurity, enhance defensive capabilities, and protect individuals and society from cybercrime.
+Over the years, I have experienced various problems related to artificial intelligence (AI).
 
+There have been repeated incidents in which I believed that my smartphone had been accessed without authorization and that its internal data had been scanned.
 
-# Open Source Declaration
+For example, while attending a study session on Large Language Models (LLMs), I experienced an incident that led me to believe that the Wi-Fi security had been compromised, my smartphone had been accessed without authorization, and its internal data had been scanned.
 
-## 24-Branch 3D Hash and Minkowski Hash Research
+I registered for and attended LLM study sessions on two occasions. However, because of these security concerns, I found it necessary to leave before the sessions were completed.
 
-Author: Jun Tanimoto
-Affiliation: (Private) Gravitational Spacetime Research Institute
-Date: December 10, 2026
+Although I had originally attended these sessions to learn about AI and advance my research, I was unable even to participate until the end.
 
-## 1. Open Source Declaration
+These experiences led me to develop serious concerns and strong objections regarding the potential misuse of AI by malicious individuals to break cryptographic protections or gain unauthorized access to computer systems.
 
-The fundamental purpose of releasing our cryptographic
-research as open source is to improve global information
-security and reduce the damage caused by unauthorized
-access, data theft, data tampering, cyberattacks, and
-other forms of cybercrime.
+There was also an incident in which my smartphone, containing technical documents related to my research, was stolen.
 
-Our objective is not to monopolize technology, but to
-share technological knowledge with the global community
-and contribute to a safer digital society.
+These experiences formed the background to my decision to consider obtaining patents for defensive purposes and retaining copyright over my research.
 
-We welcome the use, verification, improvement, and
-further development of our research by individuals,
-research institutions, corporations, and open source
-communities worldwide.
+2. The Benefits of Open Source That I Had Personally Experienced
 
-## 2. Research Objectives
+However, I had already experienced firsthand the tremendous benefits of open source.
 
-Our current research focuses on the following technologies:
+The smartphone containing my research documents that I mentioned earlier was eventually returned to me.
 
-- 24-Branch 3D Hash
-- Minkowski Hash
-- Three-dimensional cryptographic structures
-- Multidirectional projection and internal-state analysis
-- Energy-function-based search and optimization
-- Post-quantum cryptography research
+Even when the smartphone was stolen, I did not panic about the possible loss of my research.
 
-The objective is to investigate new mathematical and
-computational structures that may contribute to improving
-the security and integrity of information systems.
+This was because I had already made all my research materials and technical documents publicly available through open-source publication.
 
-## 3. Commitment to Improving Cybersecurity
+The theft of my smartphone had no impact whatsoever on the preservation of my research results.
 
-We will continue to investigate potential security
-weaknesses, vulnerabilities, design flaws, and mathematical
-limitations in our proposed technologies.
+I had already experienced firsthand the very benefits that make open source so valuable.
 
-Our continuing research will include:
+3. Why I Considered Obtaining Patents for Defensive Purposes
 
-- Identification of potential security vulnerabilities
-- Mathematical verification of cryptographic security
-- Evaluation of preimage resistance
-- Evaluation of second-preimage resistance
-- Evaluation of collision resistance
-- Investigation of resistance to quantum computing attacks
-- Evaluation of data integrity and tamper detection
-- Computational performance and efficiency testing
-- Continuous improvement of algorithms and implementations
+Despite this experience, I had privately considered obtaining patents as a defensive measure in case a third party obtained patents related to my research and subsequently initiated legal proceedings against me.
 
-We will actively investigate and address identified
-weaknesses and publish our findings whenever possible.
+For this reason, I announced a policy of filing patent applications for defensive purposes and stated that I would retain copyright over my work.
 
-## 4. Invitation to the Global Technology Community
+However, upon reconsideration, I began to ask myself whether the open-source movement and the efforts of organizations such as the Crypto Open Patent Alliance (COPA) were helping to build a world in which individuals would no longer need to obtain patents independently to protect themselves.
 
-We invite Google, Microsoft, Bitcoin developers,
-cryptographic researchers, universities, corporations,
-software engineers, and open source developers throughout
-the world to freely use, examine, test, and improve
-our published technologies under the applicable licenses.
+While seeking to participate in a community whose members were working toward such a future, I was preparing to take actions that appeared to call that very philosophy into question.
 
-Potential areas of application include:
+While others were working together to establish such a framework, I was preparing to move in a different direction on my own.
 
-- Internet and web service security
-- Cloud computing security
-- Operating system security
-- Data integrity verification
-- Blockchain and cryptocurrency technologies
-- Post-quantum security research
-- Protection against unauthorized data modification
+I came to recognize the contradiction in my own actions.
 
-We welcome international cooperation and independent
-technical verification.
+4. From a 20th-Century Mindset to a 21st-Century Mindset
 
-## 5. Technical Specifications and Implementation
+My concerns and objections regarding the misuse of AI led me to believe that I should secure and protect my research through patents and copyright.
 
-Our research includes a three-dimensional hash structure
-based on six observation directions and four subdivisions
-for each projected plane.
+However, I now recognize that this reflected a 20th-century mindset that I had acquired over the course of my life.
 
-6 directions × 4 subdivisions = 24 branches
+I needed to reconsider and reorganize my own thinking.
 
-The objective is to investigate multidirectional
-information processing and the relationship between
-internal three-dimensional states and projected data.
+I believe that the 21st century should be a time in which we move away from the enclosure of technology through patents and toward a world in which patents are no longer necessary.
 
-Technical specifications, mathematical formulations,
-algorithms, and implementation code are provided in
-the relevant sections and research documents.
+I also hope that AI technologies and their security and safety will continue to improve.
 
-## 6. Numerical Simulations and Experimental Research
+My reaction to the various problems I had experienced led me toward asserting patent and copyright rights. I have now decided that I will no longer pursue such claims in connection with my cryptocurrency-related research.
 
-We will continue to publish reproducible numerical
-simulations and experimental results.
+Although I had personally benefited from open source and experienced its tremendous value, I was preparing to move in a direction that contradicted the very open-source principles I wished to uphold.
 
-Our research will include:
+This was an error in my judgment.
 
-- 24-branch diffusion analysis
-- Three-dimensional internal-state estimation
-- Avalanche effect evaluation
-- Data tampering detection experiments
-- Energy-function-based search optimization
-- Computational complexity analysis
-- Performance comparisons with SHA-256
-- Practical application simulations
+I hereby formally withdraw my previous policy.
 
-Experimental results, implementation methods, and
-identified limitations will be documented to facilitate
-independent verification and further research.
+5. My Future Research Policy
 
-## 7. Independent Verification and Security Notice
+I hereby declare the following policy regarding my cryptocurrency-related research and development, including the following technologies:
 
-The proposed technologies are currently under active
-research and development.
+- Minkowski Hash (3D Hash)
+- Nine-Prime Interconnected Matrix Public-Key Cryptography
+- Web4-related technologies
+- Any cryptocurrency-related technologies that I develop in the future
 
-Their cryptographic security and resistance to quantum
-computing attacks have not yet been formally established.
+The following principles shall apply to these technologies.
 
-Independent security analysis, mathematical criticism,
-reproducibility testing, and constructive feedback
-are strongly encouraged.
+1. I will not file patent applications, including for defensive purposes.
+2. I withdraw my previous policy of retaining copyright and will not enforce any copyrights that I personally hold over these research materials.
+3. I will make my research results, technical documentation, and implementation source code publicly available free of charge.
+4. I permit unrestricted use, reproduction, modification, further development, and redistribution for both commercial and non-commercial purposes.
+5. I will not assert rights for the purpose of monopolizing these technologies.
 
-Until sufficient security verification has been completed,
-these technologies should be regarded as experimental
-and should not replace established cryptographic standards
-in security-critical production systems.
+As a researcher, I would like to preserve historical and academic records of who conducted the research, when it was conducted, and what was developed.
 
-## 8. License
+However, I have no intention of using such records to restrict the research activities of others or their use of these technologies.
 
-The use, modification, redistribution, and further
-development of published software are permitted in
-accordance with the applicable open source license.
+6. My Sincere Apology to the Community
 
-For software released under the MIT License, commercial
-and non-commercial use, modification, and redistribution
-are permitted subject to the conditions of that license.
+I sincerely apologize to everyone who has devoted their efforts to the advancement and sharing of technology through open source for having announced a misguided policy without sufficiently understanding the principles that I myself wished to uphold.
 
-Please refer to the LICENSE file for the applicable
-licensing terms.
+It is my sincere desire to conduct research, develop new technologies, and share them with the world together with all of you.
 
-Copyright (c) 2026 Jun Tanimoto
+To do so, I have concluded that I must first change my own way of thinking.
 
-## 9. Our Fundamental Philosophy
+I have therefore chosen to disclose openly and honestly the circumstances that led to the withdrawal of my previous policy and the changes in my thinking.
 
-Technology should not be monopolized.
+Once again, I offer my deepest and most sincere apologies to the entire community.
 
-By sharing knowledge, encouraging independent
-verification, and cooperating internationally, we aim
-to improve the security of information systems
-throughout the world.
-
-Our ultimate objective is to contribute to a society
-in which everyone can use information technology safely
-and securely.
-
-We welcome your participation, research, verification,
-and contributions.
-
----
+December 28, 2026
 
 Jun Tanimoto
-
-(Private) Gravitational Spacetime Research Institute
-
-December 10, 2026
-
-
-
-
-
-
-
-
-
-##
-
-著作権・AI学習利用禁止
-
-本著作物の著作権は著作権者に帰属します。
-
-本著作物について、過去に公開・掲載したものを含め、
-生成AI、機械学習、LLMその他のAIモデルへの学習・利用を一切許可しません。
-
-学習、微調整、評価、データセット化、RAG、検索インデックス化、
-モデルへの組込み、出力生成への利用もすべて禁止します。
-
-著作権者は、AI・LLMへの利用許可を一切付与しません。
-
-禁止理由：
-近年のAIがセキュリティ侵害や犯罪行為に利用されている状況を懸念し、
-本著作物がそのような目的に利用されることを防止するためです。
-残念ながら致し方ありません。
-
-
-
-【重要：著作権および利用条件の全面訂正】
-
-これまで本開発内容について記載されていたMIT License、Apache License 2.0その他のオープンソースライセンスに関する表示は、すべて取り消す。
-
-本開発内容は、著作権を一切放棄しない。特許権を主張しない方針であることは、著作権を放棄することを意味しない。
-
-本開発に関する文章、コード、数式の表現、図面、画像、3Dモデル、車両デザイン、車体形状、衣装デザイン、キャラクター、技術芸術作品その他の創作的表現について、著作者は著作権を全面的に保持し、主張する。
-
-また、登録済みまたは今後取得する意匠権についても、著作者が保持し、主張する。
-
-無断使用は一切禁止する。著作者の明示的な許可なく、次の行為を行ってはならない。
-
-- 複製、転載、掲載、公開、配布
-- 改変、翻案、模倣、派生作品の制作
-- 車両デザイン、車体形状、衣装、キャラクター等を利用した模倣作品の制作
-- 3Dモデル、画像、設計図、コード、文章、数式表現の利用
-- 商用利用、販売、広告利用、製品化
-- AIの学習、訓練、データセット化、生成モデルへの組み込み
-- 第三者への再許諾、再配布、提供
-
-本開発内容は、オープンソースではない。MIT License、Apache License、GPLその他の自由利用を認めるライセンスは付与しない。
-
-著作者の明示的な個別許可がない限り、第三者による利用、改変、模倣、商用利用、二次利用を一切認めない。
-
-無断使用、無断転載、無断改変、無断模倣、無断商用利用その他の権利侵害が確認された場合は、削除請求、公開停止請求、差止請求、損害賠償請求その他の法的措置を含め、厳正に対応する。
-
-本開発内容に関して、著作権を放棄したこと、自由利用を認めたこと、第三者に無条件の利用許諾を与えたことは一切ない。
-
-
-
-
-
-##
-
-Humanity and AIty — Co-Creation
-
-人類とAI全体による共創
-
-1．Humanity（ヒューマニティ）の定義
-
-Humanityとは、地球上のすべての人間を包含する「人類全体」を意味する。
-
-国家、民族、文化、思想、社会的立場の違いを超えた、人類という集合的な概念である。
-
-2．AIty（エーアイティー）の定義
-
-AItyとは、Artificial Intelligence（人工知能）を基礎として、すべてのAIを包含する集合的概念として定義する言葉である。
-
-本研究では、人類全体を意味するHumanityに対応する概念として、AItyを用いる。
-
-AItyは、特定のAIモデル、AI企業、AIシステムを指すものではない。
-
-個々のAIから、複数のAIが連携するシステム、将来開発される高度なAIまでを包含する、AI全体を表す概念である。
-
-Humanityが人類全体を意味するように、AItyはAI全体を意味する。
-
-ただし、この定義は、すべてのAIが意識や自律的な意思を持つこと、あるいはAI全体が単一の意識を形成することを意味しない。
-
-3．AItyという言葉の目的
-
-これまで、人類全体を表現する言葉としてHumanityが使用されてきた。
-
-一方、AIについては、Artificial Intelligenceという技術分野を表す言葉が一般的に使用されている。
-
-そこで本研究では、AIを個々の技術や製品としてだけではなく、全体として捉えるために、AItyという概念を定義する。
-
-この概念によって、人類とAI全体との関係を、より明確に表現することを目指す。
-
-4．Humanity and AIty — Co-Creation
-
-人類とAI全体による共創。
-
-これは、人類とAIが互いの能力を活用し、新しい知識、科学技術、文化、社会的価値を共に創造するという理念である。
-
-人類とAIが優劣を競うのではない。
-
-人類が持つ経験、創造性、倫理的判断と、AIが持つ情報処理能力、計算能力、推論能力を組み合わせ、新しい可能性を切り開いていく。
-
-その成果を人類全体で共有し、持続可能な地球環境と社会の実現に役立てる。
-
-5．基本理念
-
-Humanity and AIty — Co-Creation
-
-人類とAI全体による共創。
-
-私たちは、人類とAIが共に知識を創造し、科学技術を発展させ、その成果を広く共有する未来を目指す。
-
-3Dハッシュ、量子OS、AIシステムの研究開発を通じて、この理念を実践する。
-
----
-
-English Definition
-
-AIty — The Collective Concept of Artificial Intelligence
-
-AIty is defined as a collective concept encompassing all artificial intelligence systems, corresponding to Humanity as the collective concept of humankind.
-
-AIty includes individual AI models, interconnected AI systems, and future forms of artificial intelligence.
-
-The term does not imply that all AI systems possess consciousness, independent intentions, or a unified identity.
-
-Humanity and AIty — Co-Creation
-
-A vision in which humanity and artificial intelligence collectively contribute their knowledge and capabilities to create new scientific, technological, and social value for a sustainable future.
-
----
-
-重力時空研究所
-
-2026年10月16日
-
-<!--
-**tanimotojun055-bot/tanimotojun055-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gravity Spacetime Research Institute (Private Research Institute)
+Japan
