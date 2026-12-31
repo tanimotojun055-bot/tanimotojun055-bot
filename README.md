@@ -1,3 +1,5 @@
+No Patent keep only Copyright
+
 Withdrawal of My Previous Research Policy and an Apology to the Community
 
 Withdrawal of My Previous Policy on Patent Applications and Copyright Retention for Cryptocurrency-Related Technologies
