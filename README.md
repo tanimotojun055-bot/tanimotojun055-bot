@@ -1,4 +1,4 @@
-No Patent keep only Copyright
+No Patent But Copyright Retained.
 
 Withdrawal of My Previous Research Policy and an Apology to the Community
 
